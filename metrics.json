@@ -1,0 +1,15 @@
+{
+  "accuracy": 96.39,
+  "precision": 96.4,
+  "recall": 96.39,
+  "f1": 96.36,
+  "rows": 1800,
+  "train_rows": 1440,
+  "test_rows": 360,
+  "classes": [
+    "COPD",
+    "Cardiovascular Disease",
+    "Chronic Kidney Disease",
+    "Diabetes"
+  ]
+}

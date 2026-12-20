@@ -1,0 +1,9 @@
+facility,specialty,dhs,pcw,service
+Green Valley Medical Centre,Diabetes,0.91,0.87,Endocrine support
+Hope Renal Clinic,Chronic Kidney Disease,0.94,0.89,Renal support
+HeartLine Medical Centre,Cardiovascular Disease,0.93,0.86,Cardiovascular support
+BreathCare Clinic,COPD,0.92,0.88,Respiratory support
+Unity General Hospital,Diabetes,0.83,0.84,General chronic-care support
+Unity General Hospital,Chronic Kidney Disease,0.84,0.82,General chronic-care support
+Unity General Hospital,Cardiovascular Disease,0.85,0.83,General chronic-care support
+Unity General Hospital,COPD,0.82,0.81,General chronic-care support
